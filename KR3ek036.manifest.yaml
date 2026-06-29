@@ -1,0 +1,2751 @@
+canonical_identifier: bkk:krp/KR3ek036/v1
+canonical_location: https://kanripo.org/bkk/KR3ek036/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 瘍科捷徑
+  identifiers:
+    krp: KR3ek036
+  tags:
+    kr-categories: KR3ek
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ek036.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3ek036_001.yaml, hash: 'sha256:ab1adbbe2f3e83a1f45be3ecb201a824f50e560988de1e6cd123540cf1c02d19'}
+  - {seq: 2, filename: KR3ek036_002.yaml, hash: 'sha256:fe05a2ad26109aa7dda9bb20519de7e5038ce9ed2a9d9f75d5f1072fe9ee16ed'}
+  - {seq: 3, filename: KR3ek036_003.yaml, hash: 'sha256:af9b1c17334759606c2b898c19441ace389059f995d52ba7f393e3f9b5b61719'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ek036_001.markers.yaml, hash: 'sha256:347c6c8fe60ba4939d8d2b68dca217775dfd692d5e04ad1a7c789556d290507f'}
+  - {seq: 2, role: markers, filename: assets/KR3ek036_002.markers.yaml, hash: 'sha256:dbc95f02711425b7b2d96aa055aaf14778787d562b156ec4afce6fd1be0d7f65'}
+  - {seq: 3, role: markers, filename: assets/KR3ek036_003.markers.yaml, hash: 'sha256:240231eb5bc40a822cda2b5cc69bdffa450bcb06944a3d7908f3299394de27f1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 12670
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d2
+    span:
+    - body
+    - 2
+    - 217
+  label: 癰疽原委論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d3
+    span:
+    - body
+    - 217
+    - 693
+  label: 癰疽治法歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d4
+    span:
+    - body
+    - 693
+    - 858
+  label: 癰疽陽症歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d5
+    span:
+    - body
+    - 858
+    - 1023
+  label: 癰疽陰症歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d6
+    span:
+    - body
+    - 1023
+    - 1170
+  label: 癰疽半陰半陽歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d7
+    span:
+    - body
+    - 1170
+    - 1418
+  label: 癰疽五善七惡歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d8
+    span:
+    - body
+    - 1418
+    - 2446
+  label: 治病則例歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d9
+    span:
+    - body
+    - 2446
+    - 2702
+  label: 論病生死歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d10
+    span:
+    - body
+    - 2702
+    - 3522
+  label: 腫瘍治法歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d11
+    span:
+    - body
+    - 3522
+    - 4019
+  label: 外治法歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d12
+    span:
+    - body
+    - 4019
+    - 5287
+  label: 潰瘍治法歌
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d13
+    span:
+    - body
+    - 5287
+    - 7679
+  label: 頭部
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d2
+    span:
+    - body
+    - 5289
+    - 5348
+  label: 百會疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d3
+    span:
+    - body
+    - 5348
+    - 5379
+  label: 透腦疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d4
+    span:
+    - body
+    - 5379
+    - 5410
+  label: 侵腦疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d5
+    span:
+    - body
+    - 5410
+    - 5441
+  label: 佛頂疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d6
+    span:
+    - body
+    - 5441
+    - 5472
+  label: 玉枕疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d7
+    span:
+    - body
+    - 5472
+    - 5804
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d8
+    span:
+    - body
+    - 5804
+    - 5834
+  label: 額疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d9
+    span:
+    - body
+    - 5834
+    - 5906
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d10
+    span:
+    - body
+    - 5906
+    - 5936
+  label: 鬢疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d11
+    span:
+    - body
+    - 5936
+    - 5968
+  label: 夭疽銳毒
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d12
+    span:
+    - body
+    - 5968
+    - 5999
+  label: 耳後疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d13
+    span:
+    - body
+    - 5999
+    - 6030
+  label: 耳根毒
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d14
+    span:
+    - body
+    - 6030
+    - 6358
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d15
+    span:
+    - body
+    - 6358
+    - 6537
+  label: 油風
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d16
+    span:
+    - body
+    - 6537
+    - 6758
+  label: 白屑風
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d17
+    span:
+    - body
+    - 6758
+    - 7009
+  label: 禿瘡
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d18
+    span:
+    - body
+    - 7009
+    - 7157
+  label: 肥瘡
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d19
+    span:
+    - body
+    - 7157
+    - 7188
+  label: 螻蛄癤
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d13d20
+    span:
+    - body
+    - 7188
+    - 7679
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d14
+    span:
+    - body
+    - 7679
+    - 8829
+  label: 面部
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d14d2
+    span:
+    - body
+    - 7681
+    - 7722
+  label: 顴瘍顴疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d14d3
+    span:
+    - body
+    - 7722
+    - 7980
+  label: 顴疔
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d14d4
+    span:
+    - body
+    - 7980
+    - 8077
+  label: 面發毒
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d14d5
+    span:
+    - body
+    - 8077
+    - 8234
+  label: 痄腮
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d14d6
+    span:
+    - body
+    - 8234
+    - 8461
+  label: 骨槽風
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d14d7
+    span:
+    - body
+    - 8461
+    - 8520
+  label: 發頤
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d14d8
+    span:
+    - body
+    - 8520
+    - 8638
+  label: 時毒
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d14d9
+    span:
+    - body
+    - 8638
+    - 8669
+  label: 鳳眉疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d14d10
+    span:
+    - body
+    - 8669
+    - 8700
+  label: 眉心疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d14d11
+    span:
+    - body
+    - 8700
+    - 8731
+  label: 龍泉疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d14d12
+    span:
+    - body
+    - 8731
+    - 8762
+  label: 虎鬚毒
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d14d13
+    span:
+    - body
+    - 8762
+    - 8829
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d15
+    span:
+    - body
+    - 8829
+    - 9868
+  label: 項部
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d15d2
+    span:
+    - body
+    - 8831
+    - 8861
+  label: 腦疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d15d3
+    span:
+    - body
+    - 8861
+    - 8892
+  label: 天柱疽
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d15d4
+    span:
+    - body
+    - 8892
+    - 8944
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d15d5
+    span:
+    - body
+    - 8944
+    - 9126
+  label: 纏頸風痰
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d15d6
+    span:
+    - body
+    - 9126
+    - 9182
+  label: 鎖喉癰
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d15d7
+    span:
+    - body
+    - 9182
+    - 9663
+  label: 瘰癧
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d15d8
+    span:
+    - body
+    - 9663
+    - 9754
+  label: 石痰
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d15d9
+    span:
+    - body
+    - 9754
+    - 9868
+  label: 失榮症
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d16
+    span:
+    - body
+    - 9868
+    - 10060
+  label: 背部
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d16d2
+    span:
+    - body
+    - 9870
+    - 9910
+  label: 上中下三發背
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d16d3
+    span:
+    - body
+    - 9910
+    - 9941
+  label: 上搭手
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d16d4
+    span:
+    - body
+    - 9941
+    - 9972
+  label: 中搭手
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d16d5
+    span:
+    - body
+    - 9972
+    - 10060
+  label: 下搭手
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d17
+    span:
+    - body
+    - 10060
+    - 10339
+  label: 腰部
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d17d2
+    span:
+    - body
+    - 10062
+    - 10109
+  label: 腎俞發
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d17d3
+    span:
+    - body
+    - 10109
+    - 10339
+  label: 纏腰火丹
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d18
+    span:
+    - body
+    - 10339
+    - 10674
+  label: 眼部
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d18d2
+    span:
+    - body
+    - 10341
+    - 10373
+  label: 眼疱菌毒
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d18d3
+    span:
+    - body
+    - 10373
+    - 10513
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d18d4
+    span:
+    - body
+    - 10513
+    - 10568
+  label: 眼丹
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d18d5
+    span:
+    - body
+    - 10568
+    - 10674
+  label: 漏睛瘡
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d19
+    span:
+    - body
+    - 10674
+    - 11335
+  label: 鼻部
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d19d2
+    span:
+    - body
+    - 10676
+    - 10790
+  label: 鼻疔
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d19d3
+    span:
+    - body
+    - 10790
+    - 10866
+  label: 鼻䘌瘡
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d19d4
+    span:
+    - body
+    - 10866
+    - 10938
+  label: 鼻淵
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d19d5
+    span:
+    - body
+    - 10938
+    - 11069
+  label: 鼻痔
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d19d6
+    span:
+    - body
+    - 11069
+    - 11164
+  label: 鼻衄
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d19d7
+    span:
+    - body
+    - 11164
+    - 11335
+  label: 肺風粉刺
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d20
+    span:
+    - body
+    - 11335
+    - 11617
+  label: 耳部
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d20d2
+    span:
+    - body
+    - 11337
+    - 11367
+  label: 黑疔
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d20d3
+    span:
+    - body
+    - 11367
+    - 11518
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d20d4
+    span:
+    - body
+    - 11518
+    - 11617
+  label: 耳痔菌挺
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d21
+    span:
+    - body
+    - 11617
+    - 11878
+  label: 口部
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d21d2
+    span:
+    - body
+    - 11619
+    - 11748
+  label: 大人口破
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d21d3
+    span:
+    - body
+    - 11748
+    - 11878
+  label: 口糜
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d22
+    span:
+    - body
+    - 11878
+    - 12034
+  label: 唇部
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d22d2
+    span:
+    - body
+    - 11880
+    - 11942
+  label: 反唇鎖口疔
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d22d3
+    span:
+    - body
+    - 11942
+    - 12034
+  label: 繭唇風
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2d23
+    span:
+    - body
+    - 12034
+    - 12670
+  label: 齒部
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d23d2
+    span:
+    - body
+    - 12036
+    - 12171
+  label: 牙衄
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d23d3
+    span:
+    - body
+    - 12171
+    - 12321
+  label: 鑽牙疳
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d23d4
+    span:
+    - body
+    - 12321
+    - 12371
+  label: 牙疔
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d23d5
+    span:
+    - body
+    - 12371
+    - 12437
+  label: 牙癰
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d23d6
+    span:
+    - body
+    - 12437
+    - 12625
+  label: 走馬牙疳
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek036_jc_001-d2.d23d7
+    span:
+    - body
+    - 12625
+    - 12670
+  label: 爛牙疳
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.h1s1
+    span:
+    - body
+    - 0
+    - 11548
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d2
+    span:
+    - body
+    - 2
+    - 495
+  label: 舌部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d2d2
+    span:
+    - body
+    - 4
+    - 47
+  label: 舌脹
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d2d3
+    span:
+    - body
+    - 47
+    - 132
+  label: 痰包
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d2d4
+    span:
+    - body
+    - 132
+    - 176
+  label: 舌衄
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d2d5
+    span:
+    - body
+    - 176
+    - 379
+  label: 重舌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d2d6
+    span:
+    - body
+    - 379
+    - 495
+  label: 舌菌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d3
+    span:
+    - body
+    - 495
+    - 1374
+  label: 喉部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d3d2
+    span:
+    - body
+    - 497
+    - 531
+  label: 緊喉風
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d3d3
+    span:
+    - body
+    - 531
+    - 839
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d3d4
+    span:
+    - body
+    - 839
+    - 1019
+  label: 陰虛喉痹
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d3d5
+    span:
+    - body
+    - 1019
+    - 1110
+  label: 喉癬
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d3d6
+    span:
+    - body
+    - 1110
+    - 1155
+  label: 上齶癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d3d7
+    span:
+    - body
+    - 1155
+    - 1196
+  label: 鎖喉毒
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d3d8
+    span:
+    - body
+    - 1196
+    - 1236
+  label: 乳蛾
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d3d9
+    span:
+    - body
+    - 1236
+    - 1374
+  label: 喉瘤
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d4
+    span:
+    - body
+    - 1374
+    - 1421
+  label: 胸部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d4d2
+    span:
+    - body
+    - 1376
+    - 1421
+  label: 井疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d5
+    span:
+    - body
+    - 1421
+    - 1923
+  label: 乳部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d5d2
+    span:
+    - body
+    - 1423
+    - 1591
+  label: 內外吹乳
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d5d3
+    span:
+    - body
+    - 1591
+    - 1676
+  label: 乳癰乳疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d5d4
+    span:
+    - body
+    - 1676
+    - 1828
+  label: 乳癧乳癖同
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d5d5
+    span:
+    - body
+    - 1828
+    - 1923
+  label: 乳岩
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d6
+    span:
+    - body
+    - 1923
+    - 2123
+  label: 腹部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d6d2
+    span:
+    - body
+    - 1925
+    - 1955
+  label: 幽癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d6d3
+    span:
+    - body
+    - 1955
+    - 1986
+  label: 中脘疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d6d4
+    span:
+    - body
+    - 1986
+    - 2016
+  label: 臍癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d6d5
+    span:
+    - body
+    - 2016
+    - 2047
+  label: 少腹疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d6d6
+    span:
+    - body
+    - 2047
+    - 2123
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d7
+    span:
+    - body
+    - 2123
+    - 2221
+  label: 腋部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d7d2
+    span:
+    - body
+    - 2125
+    - 2184
+  label: 腋癰疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d7d3
+    span:
+    - body
+    - 2184
+    - 2221
+  label: 暗疔
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d8
+    span:
+    - body
+    - 2221
+    - 2451
+  label: 肋部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d8d2
+    span:
+    - body
+    - 2223
+    - 2259
+  label: 肋疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d8d3
+    span:
+    - body
+    - 2259
+    - 2304
+  label: 淵疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d8d4
+    span:
+    - body
+    - 2304
+    - 2395
+  label: 內發丹毒
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d8d5
+    span:
+    - body
+    - 2395
+    - 2451
+  label: 脅癰脅疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d9
+    span:
+    - body
+    - 2451
+    - 3854
+  label: 內部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d9d2
+    span:
+    - body
+    - 2453
+    - 2511
+  label: 肺癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d9d3
+    span:
+    - body
+    - 2511
+    - 3163
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d9d4
+    span:
+    - body
+    - 3163
+    - 3378
+  label: 大小腸癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d9d5
+    span:
+    - body
+    - 3378
+    - 3518
+  label: 胃癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d9d6
+    span:
+    - body
+    - 3518
+    - 3553
+  label: 脾癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d9d7
+    span:
+    - body
+    - 3553
+    - 3600
+  label: 肝癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d9d8
+    span:
+    - body
+    - 3600
+    - 3742
+  label: 心癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d9d9
+    span:
+    - body
+    - 3742
+    - 3818
+  label: 腎癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d9d10
+    span:
+    - body
+    - 3818
+    - 3854
+  label: 三焦癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d10
+    span:
+    - body
+    - 3854
+    - 3892
+  label: 肩部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d10d2
+    span:
+    - body
+    - 3856
+    - 3892
+  label: 肩疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d11
+    span:
+    - body
+    - 3892
+    - 4083
+  label: 臑部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d11d2
+    span:
+    - body
+    - 3894
+    - 3929
+  label: 臑疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d11d3
+    span:
+    - body
+    - 3929
+    - 3965
+  label: 魚肚發
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d11d4
+    span:
+    - body
+    - 3965
+    - 4083
+  label: 石榴疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d12
+    span:
+    - body
+    - 4083
+    - 4323
+  label: 臂部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d12d2
+    span:
+    - body
+    - 4085
+    - 4148
+  label: 臂疽臂癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d12d3
+    span:
+    - body
+    - 4148
+    - 4207
+  label: 兌疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d12d4
+    span:
+    - body
+    - 4207
+    - 4268
+  label: 腕癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d12d5
+    span:
+    - body
+    - 4268
+    - 4323
+  label: 螻蛄串
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d13
+    span:
+    - body
+    - 4323
+    - 4785
+  label: 手部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d13d2
+    span:
+    - body
+    - 4325
+    - 4380
+  label: 手背發
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d13d3
+    span:
+    - body
+    - 4380
+    - 4411
+  label: 掌心毒
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d13d4
+    span:
+    - body
+    - 4411
+    - 4442
+  label: 手丫發
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d13d5
+    span:
+    - body
+    - 4442
+    - 4471
+  label: 疔
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d13d6
+    span:
+    - body
+    - 4471
+    - 4501
+  label: 代指
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d13d7
+    span:
+    - body
+    - 4501
+    - 4560
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d13d8
+    span:
+    - body
+    - 4560
+    - 4617
+  label: 蜣螂蛀
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d13d9
+    span:
+    - body
+    - 4617
+    - 4785
+  label: 鵝掌風
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d14
+    span:
+    - body
+    - 4785
+    - 6871
+  label: 下部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d14d2
+    span:
+    - body
+    - 4787
+    - 5117
+  label: 懸癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d14d3
+    span:
+    - body
+    - 5117
+    - 5165
+  label: 跨馬癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d14d4
+    span:
+    - body
+    - 5165
+    - 5375
+  label: 便毒魚口橫痃
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d14d5
+    span:
+    - body
+    - 5375
+    - 5758
+  label: 下疳
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d14d6
+    span:
+    - body
+    - 5758
+    - 5870
+  label: 陰蝨瘡
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d14d7
+    span:
+    - body
+    - 5870
+    - 6023
+  label: 腎囊癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d14d8
+    span:
+    - body
+    - 6023
+    - 6110
+  label: 腎囊風
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d14d9
+    span:
+    - body
+    - 6110
+    - 6170
+  label: 婦人陰瘡
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d14d10
+    span:
+    - body
+    - 6170
+    - 6871
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d15
+    span:
+    - body
+    - 6871
+    - 8761
+  label: 臀部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d15d2
+    span:
+    - body
+    - 6873
+    - 7099
+  label: 鸛口疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d15d3
+    span:
+    - body
+    - 7099
+    - 7138
+  label: 坐馬癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d15d4
+    span:
+    - body
+    - 7138
+    - 7175
+  label: 臀癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d15d5
+    span:
+    - body
+    - 7175
+    - 7277
+  label: 上下馬癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d15d6
+    span:
+    - body
+    - 7277
+    - 7549
+  label: 臟毒
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d15d7
+    span:
+    - body
+    - 7549
+    - 8611
+  label: 痔瘡
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d15d8
+    span:
+    - body
+    - 8611
+    - 8761
+  label: 坐板瘡
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d16
+    span:
+    - body
+    - 8761
+    - 9331
+  label: 股部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d16d2
+    span:
+    - body
+    - 8763
+    - 8794
+  label: 附骨疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d16d3
+    span:
+    - body
+    - 8794
+    - 9003
+  label: 咬骨疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d16d4
+    span:
+    - body
+    - 9003
+    - 9331
+  label: 腿遊風
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d17
+    span:
+    - body
+    - 9331
+    - 9635
+  label: 膝部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d17d2
+    span:
+    - body
+    - 9333
+    - 9363
+  label: 膝癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d17d3
+    span:
+    - body
+    - 9363
+    - 9535
+  label: 鶴膝風
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d17d4
+    span:
+    - body
+    - 9535
+    - 9635
+  label: 委中毒
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d18
+    span:
+    - body
+    - 9635
+    - 10484
+  label: 脛部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d18d2
+    span:
+    - body
+    - 9637
+    - 9676
+  label: 魚肚癰
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d18d3
+    span:
+    - body
+    - 9676
+    - 9725
+  label: 內外踝疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d18d4
+    span:
+    - body
+    - 9725
+    - 9775
+  label: 穿踝疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d18d5
+    span:
+    - body
+    - 9775
+    - 10400
+  label: 臁瘡
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d18d6
+    span:
+    - body
+    - 10400
+    - 10484
+  label: 四彎風
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3d19
+    span:
+    - body
+    - 10484
+    - 11548
+  label: 足部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d19d2
+    span:
+    - body
+    - 10486
+    - 10541
+  label: 足背發
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d19d3
+    span:
+    - body
+    - 10541
+    - 10659
+  label: 湧泉疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d19d4
+    span:
+    - body
+    - 10659
+    - 10689
+  label: 脫疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d19d5
+    span:
+    - body
+    - 10689
+    - 11060
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d19d6
+    span:
+    - body
+    - 11060
+    - 11137
+  label: 臭田螺
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d19d7
+    span:
+    - body
+    - 11137
+    - 11286
+  label: 牛程蹇
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d19d8
+    span:
+    - body
+    - 11286
+    - 11456
+  label: 冷疔
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek036_jc_002-d3.d19d9
+    span:
+    - body
+    - 11456
+    - 11548
+  label: 田螺疱
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 9137
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4d2
+    span:
+    - body
+    - 2
+    - 4158
+  label: 發無定處
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d2
+    span:
+    - body
+    - 6
+    - 356
+  label: 疔瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d3
+    span:
+    - body
+    - 356
+    - 514
+  label: 流注
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d4
+    span:
+    - body
+    - 514
+    - 544
+  label: 癭瘤
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d5
+    span:
+    - body
+    - 544
+    - 768
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d6
+    span:
+    - body
+    - 768
+    - 1025
+  label: 大麻風
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d7
+    span:
+    - body
+    - 1025
+    - 1632
+  label: 楊梅瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d8
+    span:
+    - body
+    - 1632
+    - 2573
+  label: 楊梅結毒
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d9
+    span:
+    - body
+    - 2573
+    - 2628
+  label: 赤白遊風
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d10
+    span:
+    - body
+    - 2628
+    - 2805
+  label: 紫白癜風
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d11
+    span:
+    - body
+    - 2805
+    - 2965
+  label: 丹毒
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d12
+    span:
+    - body
+    - 2965
+    - 3009
+  label: 粟瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d13
+    span:
+    - body
+    - 3009
+    - 3080
+  label: 枯筋箭
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d14
+    span:
+    - body
+    - 3080
+    - 3261
+  label: 疥瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d15
+    span:
+    - body
+    - 3261
+    - 3424
+  label: 癬
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d16
+    span:
+    - body
+    - 3424
+    - 3473
+  label: 黃水瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d17
+    span:
+    - body
+    - 3473
+    - 3577
+  label: 翻花瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d18
+    span:
+    - body
+    - 3577
+    - 3685
+  label: 血風瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d19
+    span:
+    - body
+    - 3685
+    - 3784
+  label: 㾦癗
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d20
+    span:
+    - body
+    - 3784
+    - 3828
+  label: 天疱瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d21
+    span:
+    - body
+    - 3828
+    - 3868
+  label: 爛皮風
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d22
+    span:
+    - body
+    - 3868
+    - 3951
+  label: 漆瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d23
+    span:
+    - body
+    - 3951
+    - 4094
+  label: 血箭
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d2d24
+    span:
+    - body
+    - 4094
+    - 4158
+  label: 血痣
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4d3
+    span:
+    - body
+    - 4158
+    - 6271
+  label: 雜症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d2
+    span:
+    - body
+    - 4160
+    - 4309
+  label: 跌撲
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d3
+    span:
+    - body
+    - 4309
+    - 4357
+  label: 金瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d4
+    span:
+    - body
+    - 4357
+    - 4451
+  label: 鐵針誤入咽喉
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d5
+    span:
+    - body
+    - 4451
+    - 4497
+  label: 誤吞銅錢
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d6
+    span:
+    - body
+    - 4497
+    - 4585
+  label: 骨哽咽喉
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d7
+    span:
+    - body
+    - 4585
+    - 4782
+  label: 杖瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d8
+    span:
+    - body
+    - 4782
+    - 4935
+  label: 破傷風
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d9
+    span:
+    - body
+    - 4935
+    - 4976
+  label: 發痙
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d10
+    span:
+    - body
+    - 4976
+    - 5202
+  label: 燙火傷
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d11
+    span:
+    - body
+    - 5202
+    - 5387
+  label: 凍瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d12
+    span:
+    - body
+    - 5387
+    - 5461
+  label: 人咬傷
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d13
+    span:
+    - body
+    - 5461
+    - 5521
+  label: 馬咬傷
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d14
+    span:
+    - body
+    - 5521
+    - 5551
+  label: 瘋犬傷
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d15
+    span:
+    - body
+    - 5551
+    - 5859
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d16
+    span:
+    - body
+    - 5859
+    - 5966
+  label: 蛇咬
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d17
+    span:
+    - body
+    - 5966
+    - 6019
+  label: 蜈蚣咬
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d18
+    span:
+    - body
+    - 6019
+    - 6071
+  label: 蠍蜇蠶咬
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d19
+    span:
+    - body
+    - 6071
+    - 6123
+  label: 蚯蚓傷
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d20
+    span:
+    - body
+    - 6123
+    - 6219
+  label: 百蟲入耳
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d3d21
+    span:
+    - body
+    - 6219
+    - 6271
+  label: 蠼螋傷
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4d4
+    span:
+    - body
+    - 6271
+    - 9137
+  label: 小兒雜症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d2
+    span:
+    - body
+    - 6275
+    - 6306
+  label: 赤遊丹
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d3
+    span:
+    - body
+    - 6306
+    - 6536
+  label: 治法歌
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d4
+    span:
+    - body
+    - 6536
+    - 6580
+  label: 鵝口瘡
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d5
+    span:
+    - body
+    - 6580
+    - 6641
+  label: 胎瘤
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d6
+    span:
+    - body
+    - 6641
+    - 6866
+  label: 胎癩
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d7
+    span:
+    - body
+    - 6866
+    - 7006
+  label: 葡萄疫
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d8
+    span:
+    - body
+    - 7006
+    - 7087
+  label: 臍風
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d9
+    span:
+    - body
+    - 7087
+    - 7225
+  label: 臍突
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d10
+    span:
+    - body
+    - 7225
+    - 7648
+  label: 陰腫
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d11
+    span:
+    - body
+    - 7648
+    - 7774
+  label: 小兒脫肛
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d12
+    span:
+    - body
+    - 7774
+    - 7823
+  label: 肛門作癢
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d13
+    span:
+    - body
+    - 7823
+    - 7939
+  label: 遺毒
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d14
+    span:
+    - body
+    - 7939
+    - 8194
+  label: 痘里夾癭
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d15
+    span:
+    - body
+    - 8194
+    - 8224
+  label: 痘疔
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d16
+    span:
+    - body
+    - 8224
+    - 8255
+  label: 捲簾疔
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d17
+    span:
+    - body
+    - 8255
+    - 8286
+  label: 火珠疔
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d18
+    span:
+    - body
+    - 8286
+    - 8317
+  label: 忘汲疔
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d19
+    span:
+    - body
+    - 8317
+    - 8348
+  label: 拳虎疔
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d20
+    span:
+    - body
+    - 8348
+    - 8379
+  label: 燕窩疔
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d21
+    span:
+    - body
+    - 8379
+    - 8410
+  label: 注命疔
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d22
+    span:
+    - body
+    - 8410
+    - 8441
+  label: 透腸疔
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d23
+    span:
+    - body
+    - 8441
+    - 8768
+  label: 騼龍疔
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d24
+    span:
+    - body
+    - 8768
+    - 8858
+  label: 痘毒
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d25
+    span:
+    - body
+    - 8858
+    - 8915
+  label: 痘里丹毒
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d26
+    span:
+    - body
+    - 8915
+    - 9038
+  label: 痘爛
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek036_jc_003-d4.d4d27
+    span:
+    - body
+    - 9038
+    - 9137
+  label: 痘風瘡
+  type: section
+  level: 3
+hash: sha256:ec97ed045aad45560c2cba51934adc411647f1c5b59afd56fd77951462d5dd43
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
