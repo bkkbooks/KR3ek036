@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ek036/v1
 canonical_location: https://kanripo.org/bkk/KR3ek036/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 瘍科捷徑
   identifiers:
@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3ek036_001.yaml, hash: 'sha256:402a65d54529a8d553f35a061e1650b0301c34e5f7107d93ec921769a6905771'}
-  - {seq: 2, filename: KR3ek036_002.yaml, hash: 'sha256:c667cfac88246231dd3a5f6d3ee49c266430eab6cae5410fd67c51519d25d61c'}
-  - {seq: 3, filename: KR3ek036_003.yaml, hash: 'sha256:0bb4fc6bfdcd3b28b9b93c2466a6e048c6906eadc96ca0ab2bb9b673ee17d8bf'}
+  - {seq: 1, filename: KR3ek036_001.yaml, hash: 'sha256:90bd259a840c840198473e79439e68c27a36e453547efdf12c6334011f0730bb'}
+  - {seq: 2, filename: KR3ek036_002.yaml, hash: 'sha256:d5d63604587498ce46e2541d2b993a99f5610faf690870cf6c2efca1a5310946'}
+  - {seq: 3, filename: KR3ek036_003.yaml, hash: 'sha256:b27f8722ebbc2ba0089c4d64e71b3a3c0cec2fa9fd0462e0e9b2d24161c81e59'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ek036_001.markers.yaml, hash: 'sha256:bd42435e00980e640697cb32d2e419da867dde1e61f40320198673f1c4df3707'}
-  - {seq: 2, role: markers, filename: assets/KR3ek036_002.markers.yaml, hash: 'sha256:77eefe46a875c23732c82ca71911fbe20f7637128bb082167cd2eeb8dc17f378'}
-  - {seq: 3, role: markers, filename: assets/KR3ek036_003.markers.yaml, hash: 'sha256:85c54df8c198f90a4a45436c176f19d5081ceeec76da217db81072dd64cea7bc'}
+  - {seq: 1, role: markers, filename: assets/KR3ek036_001.markers.yaml, hash: 'sha256:30335d16683052da95d8c43ff5197924ab0f81573a4c8139b4f2ca77fa05eb32'}
+  - {seq: 2, role: markers, filename: assets/KR3ek036_002.markers.yaml, hash: 'sha256:cc97a1bcfb598e931b1f10cdd5af1f3e8be219b5e3af50a45797beee1dec6e44'}
+  - {seq: 3, role: markers, filename: assets/KR3ek036_003.markers.yaml, hash: 'sha256:ef19078f7bfd8cea4f8b0f420a82052027bdb051bdf8eb170aeef9e62b993953'}
 table_of_contents:
 - ref:
     seq: 1
@@ -2745,4 +2745,7 @@ table_of_contents:
   label: 痘風瘡
   type: section
   level: 3
-hash: sha256:70c83a4af50af89511e6c242ba09d41421443894f004f68d3bcbc86aa27d6b2f
+hash: sha256:ef0d77f9908b727bec247452db8b65dc364a7eb5bada29c667c4e74286ff050e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
