@@ -21,9 +21,9 @@ assets:
   - {seq: 2, filename: KR3ek036_002-jc.yaml, hash: 'sha256:c667cfac88246231dd3a5f6d3ee49c266430eab6cae5410fd67c51519d25d61c'}
   - {seq: 3, filename: KR3ek036_003-jc.yaml, hash: 'sha256:0bb4fc6bfdcd3b28b9b93c2466a6e048c6906eadc96ca0ab2bb9b673ee17d8bf'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ek036_001-jc.markers.yaml, hash: 'sha256:09166e8fe5d9ce5ad5dff76577c98c2ee4cff05f5ac2c116cde10d110a09c976'}
-  - {seq: 2, role: markers, filename: assets/KR3ek036_002-jc.markers.yaml, hash: 'sha256:f1167b0c8d683b8cb08a98ea31e42e397497abce66024a6b610cb58f4c18a3ba'}
-  - {seq: 3, role: markers, filename: assets/KR3ek036_003-jc.markers.yaml, hash: 'sha256:3ede00affac113711696fad2cda91c85ef2cee632dffb6f1855cdb2a8de96dad'}
+  - {seq: 1, role: markers, filename: assets/KR3ek036_001-jc.markers.yaml, hash: 'sha256:02fc2af9ff4cef4f90abc136aeb4d87cc6111c0e0863a872a8320a476c664e00'}
+  - {seq: 2, role: markers, filename: assets/KR3ek036_002-jc.markers.yaml, hash: 'sha256:34d35dd493e1d90359ea24e43f097e9be6ec0bb8de79873e3608352eef87771c'}
+  - {seq: 3, role: markers, filename: assets/KR3ek036_003-jc.markers.yaml, hash: 'sha256:c1f18e3fbdd5a63ff5f06e358356b4c29e9c183443a741ea836ff3d1c65927e4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -2745,4 +2745,4 @@ table_of_contents:
   label: 痘風瘡
   type: section
   level: 3
-hash: sha256:b75e67f8c019ed1b67c171e3b54057ab85697c6892843b9bcb2c2a7d49ef1890
+hash: sha256:13e92b5bbfdcc3aeda2c35094591c43a35c599ec50be6a15474707c737b17dbf
